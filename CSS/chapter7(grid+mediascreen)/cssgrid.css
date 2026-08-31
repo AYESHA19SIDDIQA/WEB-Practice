@@ -1,0 +1,21 @@
+*{margin: 0;
+padding: 0;}
+.container{
+    display: grid;
+    background-color: tomato;
+    height: 60vh;
+    grid-row-gap: 8px ;
+    grid-column-gap: 8px;
+    /* or you can write for above as */
+    /* row gap + coloumn gap */
+    /* grid-gap: 4px 9px; */
+
+    grid-template-columns: auto auto auto auto ;
+    /* grid-template-columns: 344px 34px auto; */
+    /* grid-template-rows: 20px 20px ; */
+}
+.item{
+    background-color: wheat;
+    border: 2px solid rgb(114, 227, 250);
+    
+}

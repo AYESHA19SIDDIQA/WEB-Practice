@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+background: red;
+margin:30px;
+height: 2000px;
+width: 250px;
+border: 2px solid black;
+}
+.container1{
+background: blue;
+height: 30px;
+width: 100%;
+border: 10px solid gray;
+padding: 3px;
+box-sizing: content-box;
+
+}

@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    width: 256px;
+    height:1256px;
+    border: 2px solid red;
+    /* background: rgb(236, 105, 181); */
+    /* background-image: url('olaf.jpeg'); */
+    /* background-repeat:no-repeat; */
+    /* background-size: 132px ; */
+    /* background-position: center right ; */
+    /* background-attachment: local,scroll; */
+    /* background-image: url('olaf.jpeg'); */
+    /* order is color,image,repeat,attachment,position */
+    background: green url(olaf.jpeg) repeat scroll center;
+}
+/* body{
+    
+} */

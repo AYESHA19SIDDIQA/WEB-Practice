@@ -1,0 +1,18 @@
+html{
+    font-size: 20px;
+}
+.container{
+    font-size: 25px;
+
+}
+.box{
+    /* font-size: em; */
+    /* font-size: 3rem ; */
+    background-color: aqua;
+}
+.box2{
+    background-color: burlywood;
+    width: 50vw; 
+    /* view port /view screen ki width ka 50% */
+    height: 50vh;
+}

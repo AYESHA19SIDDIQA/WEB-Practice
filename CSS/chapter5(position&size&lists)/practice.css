@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+li{
+    display: inline;
+    font-size: 3vw;
+    padding: 0 15px;
+}
+header{
+    background: #000;
+    color: beige;
+    padding: 25px;
+    position: sticky;
+    top: 0;
+   
+}
+.con{
+    min-height: 2333px;
+    background-color: blanchedalmond;
+    /* position: relative; */
+    z-index: 3px;
+}

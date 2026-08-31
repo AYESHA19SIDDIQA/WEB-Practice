@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.red{
+background-color: rgb(72, 17, 1);
+height: 200px;
+color: beige;
+}
+.green{
+    background-color: aqua;
+    color: black;
+}

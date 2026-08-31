@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+</head>
+<body>
+    <div>
+        <form action="form.php">
+            <h1>Enter your section information</h1><br>
+                <input type="text" placeholder="Enter your name "><br>
+                <label for="sectiona">
+                    <input type="radio" name="section" value="section a" id="sectiona" >Section A
+                </label>
+                <label for="sectionb">
+                    <input type="radio" name="section" value="section b" id="sectionb">Section B <br>
+                </label>
+                <label for="messcard">
+                    <input type="checkbox" name="mess_card" id="messcard" class="red" >Want Mess Card <br>
+                </label>
+                <label for="entrycard">
+                    <input type="checkbox" name="entry_card" id="entrycard" class="yellow">Want Entrance Card <br>
+                </label>
+                Why you want to join ?<br>
+                <textarea name="explain" id="explain" placeholder="Explain your reason here"> </textarea> <br>
+                <select name="modeselection" id="modeselection">
+                    <option value="walk" >walk</option>
+                    <option value="bike" >bike</option>
+                    <option value="bicycle" >bicycle</option>
+                    <option value="car" >car</option>
+                </select>
+        </form>
+    </div>
+</body>
+</html>

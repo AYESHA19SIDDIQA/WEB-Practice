@@ -1,0 +1,13 @@
+.box1{
+    width:234px;
+    height: 400px;
+    background-color: aquamarine;
+    float: left;
+}
+.box2{
+    width:234px;
+    height: 400px;
+    background-color: rgb(214, 91, 183);
+    float: right;
+    clear: both;
+}

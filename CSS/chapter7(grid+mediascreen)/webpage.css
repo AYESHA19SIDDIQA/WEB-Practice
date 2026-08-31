@@ -1,0 +1,24 @@
+body{
+    background-color: yellowgreen;
+
+}
+.con{
+    background-color: teal;
+    color: black;
+}
+@media screen and (max-width:800px) {
+    body{
+        background-color: red;
+    }
+    .con{
+        background-color: cadetblue;
+    }
+}
+@media screen and (max-width:500px) {
+    body{
+        background-color: yellow;
+    }
+    .con{
+        background-color: rgb(185, 37, 196);
+    }
+}

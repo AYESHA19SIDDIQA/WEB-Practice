@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <link rel="stylesheet" href="transition.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <img id="im" src="baby.jpg" alt="baby">
+            <button id="btn">Toggle</button>
+        </div>
+    </div>
+</body>
+<script>
+    im.style.width ='46px';
+    im.style.height ='50px';
+    btn.addEventListener("click",()=>{
+        if(im.style.width === '560px')
+    {
+        im.style.width = '46px';
+    }
+    else if(im.style.width === '46px'){
+        im.style.width = '560px';
+    }
+
+    if(im.style.height ==='50px')
+    {
+        im.style.height = '500px';
+    }
+    else if(im.style.height === '500px'){
+        im.style.height = '50px';
+    }
+      
+    })
+        </script>
+</html>

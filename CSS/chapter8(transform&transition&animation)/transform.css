@@ -1,0 +1,18 @@
+*{padding: 0;
+margin: 0;}
+.container{
+    background-color: rgb(222, 11, 11);
+    height: 50vh;
+   
+}
+.box1{
+    border: 3px solid black;
+    display: inline-block;
+    /* transform: translate(50px); */
+    /* transform: translate(120px) ; */
+    transform-origin: 0;
+    /* transform: scale(3,4) rotate(45deg); */
+     /* transform: skew(0deg,0deg); */
+     /* transform: matrix(); */
+     transform: rotateX(9deg);
+}

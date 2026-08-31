@@ -1,0 +1,72 @@
+*{margin: 0;
+padding: 0;}
+header{
+    background-color: black;
+    height: 100px;
+}
+.progress{
+    background-color: red;
+    height: 3px;
+    width: 8px;
+    animation: progressbar 3s normal 1 ;
+}
+img{
+    display: block;
+    margin: auto;
+}
+.container{
+    background-color: blue;
+    height: 300px;
+    display: flex;
+    overflow: hidden;
+    margin: auto;
+    justify-content: center;
+}
+
+.img1{
+    transform: translate(-40vw);
+    animation: im1 3s ease-in 2s 1 ;
+}
+.img2{
+    transform: translate(0vw); 
+    animation: im2 3s ease-in 2s 1 forwards ;
+}
+.img3{
+    transform: translate(-120vw); 
+    /* animation: im3 3s ease-in 2s 1 ; */
+}
+@keyframes im1 {
+    0%{
+        transform: translate(-40vw);
+    }
+    100%{
+        transform: translate(35vw);
+    }
+}
+@keyframes im2 {
+    0%{
+        transform: translate(0vw);
+    }
+    100%{
+        transform: translate(100vw);
+    }
+}
+@keyframes im3 {
+    0%{
+        transform: translate(-120vw);
+    }
+    100%{
+        transform: translate(-40vw);
+    }
+}
+@keyframes progressbar {
+    0%{
+        width: 0ww;
+    }
+    80%{
+        width: 80vw;
+    }
+    100%{
+        width: 100vw;
+    }
+}

@@ -1,0 +1,15 @@
+ul{
+    background-color: black;
+    color: white;
+    width: 120px;
+    height:700px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+color: red;
+width: 120px;
+height: 500px;
+}

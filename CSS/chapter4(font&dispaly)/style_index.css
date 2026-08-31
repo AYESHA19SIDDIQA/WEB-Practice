@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box1{
+    width:300px;
+    height: 200px;
+    background-color: bisque;
+    display: inline-block;
+    text-align: center;
+    /*visibility: hidden; space reserved*/
+    margin: 33px;/* inline sy left right ki padding/margin pa effect ni hota, to/bottom wali limit ho jati */
+}
+.box2{
+    width: 300px;
+    height: 200px;
+    background-color: brown;
+    display: inline-block;
+}

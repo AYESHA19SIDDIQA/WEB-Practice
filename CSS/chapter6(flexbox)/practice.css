@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: brown;
+    color: aliceblue;
+    height: 10vh;
+}
+ul{
+    padding: 20px;
+}
+li{
+    list-style: none;
+    display: inline;
+    padding: 15px;
+}
+.con{
+    background-color: black;
+    height: 160vh;
+}
+
+.b1{
+    background-color: beige;
+    width:40vw;
+    height: 50vh;
+    float: left;
+}
+.b2{
+    background-color: azure;
+    width:40vw;
+    height: 50vh;
+    float: right;
+
+}

@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: brown;
+    color: aliceblue;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Add space between the items */
+    list-style: none;
+}
+img{
+    width: 40px;
+    height: 40px;
+}
+li{
+    list-style: none;
+    display: inline;
+    padding: 15px;
+}
+.ig{
+    background: blanchedalmond url(cutie.png) repeat center;
+    width: 100%;
+    height: 200px;
+
+}
+.con{
+    background-color: black;
+    /* height: 160vh; */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top:50px ;
+    padding-bottom:50px ;
+}
+
+.b1{
+    background: beige url(baby.jpg);
+    width:17vw;
+    height: 35vh;
+    margin-left: 25px;
+   
+}
+.b2{
+    background: azure url(isfj.jpg);
+    width:17vw;
+    height: 35vh;
+
+}
+.b3{
+    background: rgb(148, 206, 206) url(marvel.jpeg);
+    width:17vw;
+    height: 35vh;
+    margin-right: 25px;
+}

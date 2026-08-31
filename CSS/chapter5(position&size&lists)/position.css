@@ -1,0 +1,58 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+ ul{
+    background-color: brown;
+ }
+li{
+    /* display: inline; */
+list-style: circle inside ;
+}
+header
+{
+    background-color: black;
+    color: bisque;
+    height: 5vh;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    /* header ko uper/visible rakhny ka leay */
+    /* 2 overlapping cheezon ma jis ko oper rakhna chaty uska z index bara rakh do*/
+}
+.container{
+background-color: aquamarine;
+color: black;
+height: 444px;
+width: 50vw;
+margin: auto;
+padding: 0 50px;
+position: relative;
+}
+p{
+    text-align: center;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(181, 136, 223);
+    /* if position is absolute it moves according to its first non static parent  */
+    /* position: absolute;
+    bottom: 0;
+    left: 0; */
+
+    /* according to the window */
+    position: fixed; 
+    top: 10;
+    right: 0;
+
+    /* position: relative;
+    top: -37px;
+    left:414px; */
+}
+.box2{
+    height: 200px;
+    width: 250px;
+    background-color: rgb(226, 60, 27);
+
+}

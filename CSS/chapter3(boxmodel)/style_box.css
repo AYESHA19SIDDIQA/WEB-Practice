@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.content{
+    width:256px;
+    height:450px;
+    background: red;
+    color: blue;
+    margin: 13px;
+    padding: 14px;
+    border: 4px double black;
+    border-radius: 9px;
+}

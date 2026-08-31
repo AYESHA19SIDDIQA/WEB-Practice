@@ -1,0 +1,39 @@
+.container{
+    background-color: rgb(195, 153, 234);
+    height: 160vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* horizontal alignment by justify content and verticle alignment by align items */
+    justify-content: center;
+    /* align-items: center; */
+    align-content: center;
+}
+/* flex items */
+.box1{
+    width:234px;
+    height: 200px;
+    background-color: aquamarine;
+    border: 2px solid rosybrown;
+    order: 4;
+    align-self: flex-start;
+    flex-grow: 3;
+}
+.box2{
+    width:234px;
+    height: 200px;
+    background-color: rgb(214, 91, 183);
+    border: 2px solid rosybrown;
+}
+.box3{
+    width:234px;
+    height: 200px;
+    background-color: rgb(197, 214, 102);
+    border: 2px solid rosybrown;
+}
+.box4{
+    width:234px;
+    height: 200px;
+    background-color: rgb(194, 98, 98);
+    border: 2px solid rosybrown;
+}

@@ -1,0 +1,26 @@
+*{padding: 0;
+    margin: 0;}
+    .container{
+        background-color: rgb(222, 11, 11);
+        height: 50vh;
+       
+    }
+    .box1{
+        border: 3px solid black;
+        display: inline-block;
+        
+    }
+    
+    .box1 img{
+        width: 46px;
+        height: 50px;
+        /* transition-property: width;
+        transition-duration: 1s;
+        transition-timing-function: ease-in;
+        transition-delay: 3s; */
+        transition: width 1s ease-in-out, height 4s ease-in;
+    }
+
+    /* img:hover{
+        width: 56px;
+    } */
